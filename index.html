@@ -1,0 +1,121 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>متجر ظل القهوة </title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- النافبار -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">☕ متجر ظل القهوة </h1>
+
+      <ul class="nav-links">
+        <li><a href="#">الرئيسية</a></li>
+        <li><a href="#products">المنتجات</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+      <div class="cart-count">
+  🛒 <span id="cartCount">0</span>
+</div>
+
+
+    </nav>
+  </header>
+
+  <!-- القسم الرئيسي -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>أفضل أنواع القهوة المختصة</h2>
+      <p>
+        استمتع بأجود حبوب القهوة المحمصة بعناية.
+      </p>
+
+      <button id="shopBtn">تسوق الآن</button>
+    </div>
+  </section>
+
+  <!-- المنتجات -->
+  <section class="products" id="products">
+
+    <h2>منتجاتنا</h2>
+
+    <div class="product-container">
+
+      <!-- منتج -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="قهوة عربية">
+
+        <h3>قهوة عربية</h3>
+        <p>نكهة أصيلة ومميزة.</p>
+
+        <span>45 ريال</span>
+
+        <button class="buy-btn">أضف للسلة</button>
+      </div>
+
+      <!-- منتج -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="إسبريسو">
+
+        <h3>إسبريسو</h3>
+        <p>قهوة قوية لعشاق التركيز.</p>
+
+        <span>55 ريال</span>
+
+        <button class="buy-btn">أضف للسلة</button>
+      </div>
+
+      <!-- منتج -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop" alt="لاتيه">
+
+        <h3>لاتيه</h3>
+        <p>مذاق ناعم وكريمي.</p>
+
+        <span>40 ريال</span>
+
+        <button class="buy-btn">أضف للسلة</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- من نحن -->
+  <section class="about" id="about">
+    <h2>من نحن</h2>
+
+    <p>
+      نحن متجر متخصص في تقديم أفضل أنواع القهوة
+      بجودة عالية وطعم لا يُنسى.
+    </p>
+  </section>
+
+  <!-- تواصل -->
+  <section class="contact" id="contact">
+
+    <h2>تواصل معنا</h2>
+
+    <form>
+      <input type="text" placeholder="اسمك" required />
+      <input type="email" placeholder="بريدك الإلكتروني" required />
+      <textarea placeholder="رسالتك"></textarea>
+
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <!-- الفوتر -->
+  <footer>
+    <p>جميع الحقوق محفوظة © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
